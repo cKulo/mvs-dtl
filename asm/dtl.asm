@@ -3,7 +3,7 @@ DTL      TITLE 'DTL  Display Tape Labels        '                       00010000
          MACRO                                                          00030000
 &LABEL   MWTO  &TEXT                                                    00040000
          AIF   (L'&TEXT LE 70).GOON                                     00050000
-         MNOTE 8,'MWTO   Text length exceeds taget size'                00060000
+         MNOTE 8,'MWTO   Text length exceeds target size'               00060000
 .GOON    ANOP                                                           00070000
 &LABEL   LA    1,&TEXT                                                  00080000
          LA    15,L'&TEXT                                               00090000
@@ -15,7 +15,7 @@ DTL      TITLE 'DTL  Display Tape Labels        '                       00010000
          LCLA  &L                                                       00150000
 &L       SETA  K'&TEXT-2                                                00160000
          AIF   (&L LE 70).GOON                                          00170000
-         MNOTE 8,'TEXT   Text length exceeds taget size'                00180000
+         MNOTE 8,'TEXT   Text length exceeds target size'               00180000
 .GOON    ANOP                                                           00190000
 &LABEL   DC    H'&L'                                                    00200000
          DC    C&TEXT                                                   00210000
@@ -766,7 +766,7 @@ FSPF010T DS    0H                      IF A TM IS SENSED DURING READ    07430000
          BAL   14,WTOTYPE                                               07490000
          B     CMD999                                                   07500000
 FSPF020  DS    0H                                                       07510000
-         IOREQ CCWFSPF                 FOREWARD SPACE FILE              07520000
+         IOREQ CCWFSPF                 FORWARD SPACE FILE               07520000
          LTR   15,15                                                    07521014
          BNZ   CMD999                                                   07522014
          INCR  CNTNL                                                    07540000
