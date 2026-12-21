@@ -62,10 +62,11 @@ F DTL,END
 ```text
 mvs-dtl/
 ├── README.md          # Overview, subcommand reference & sample JCL
-└── asm/
-    └── DTL.asm        # HLASM source code (2,826 lines, APF-authorized)
+├── asm/
+│   └── dtl.asm        # HLASM source code (2,826 lines, APF-authorized)
+└── jcl/
+    └── dtl.jcl        # Job Control Language (assemble, link & run)
 ```
-
 ---
 
 ## Author
