@@ -2118,7 +2118,7 @@ IOBFLAG3 DS    0B -      I/O SUPERVISOR ERROR ROUTINE FLAG BYTE         20300001
 *                        (DEVICE DEPENDENT)                             20310001
 IOBFL3   DS    B -       FLAG 3 - STATUS ERROR COUNTS FOR MAGNETIC      20320001
 *                        DOCUMENT READER (3890) OR FLAGS FOR 3800       20330001
-*                        (OS/VS1)  (MDC307)                    ıX50AD9A 20340001
+*                        (OS/VS1)  (MDC307)                    √µX50AD9A 20340001
 IOBCCC   EQU   X'80' -   CHANNEL CONTROL CHECK ERROR COUNT (3890)       20350001
 *                                                                MDC038 20360001
 IOBICC   EQU   X'40' -   INTERFACE CONTROL CHECK ERROR COUNT (3890)     20370001
@@ -2126,39 +2126,39 @@ IOBICC   EQU   X'40' -   INTERFACE CONTROL CHECK ERROR COUNT (3890)     20370001
 IOBCDC   EQU   X'20' -   CHANNEL DATA CHECK ERROR (3890)         MDC040 20390001
 IOBACU   EQU   X'10' -   ATTENTION/CONTROL UNIT ERROR (3890)     MDC041 20400001
 IOBCNC   EQU   X'08' -   CHAIN CHECK ERROR (3890)                MDC042 20410001
-IOBSDR   EQU   X'08' -   STATISTICS ONLY FLAG (3800) (MDC306)  ıX50AD9A 20420001
-IOBMSG   EQU   X'04' -   MESSAGE FLAG (3890 OR 3800) (MDC308)  ıX50AD9A 20430001
+IOBSDR   EQU   X'08' -   STATISTICS ONLY FLAG (3800) (MDC306)  √µX50AD9A 20420001
+IOBMSG   EQU   X'04' -   MESSAGE FLAG (3890 OR 3800) (MDC308)  √µX50AD9A 20430001
 IOBICL   EQU   X'02' -   INCORRECT LENGTH ERROR (3890)           MDC020 20440001
 IOBJAM   EQU   X'02' -   SET ON WHEN JES SUBSYSTEM HAS DETECTED A       20450001
 *                        PAPER JAM SO 3800 ERP WILL SUPPRESS ITS        20460001
 *                        INTERVENTION REQUIRED MESSAGE (3800)           20470001
-*                        (MDC330)                              ıX50AD9A 20480001
-IOBLOG   EQU   X'01' -   LOG OUT FLAG (3890 OR 3800) (MDC309)  ıX50AD9A 20490001
+*                        (MDC330)                              √µX50AD9A 20480001
+IOBLOG   EQU   X'01' -   LOG OUT FLAG (3890 OR 3800) (MDC309)  √µX50AD9A 20490001
 IOBCSW   DS    0CL7 -    LOW-ORDER SEVEN BYTES OF THE LAST CSW THAT     20500001
 *                        REFLECTS THE STATUS FOR THIS REQUEST           20510001
 IOBIOCSW DS    0CL5 -    LOW-ORDER BYTES OF CSW FOR MAGNETIC DOCUMENT   20520001
 *                        READER (3890) (OS/VS1)                  MDC022 20530001
 IOBCMDA  DS    AL3 -     COMMAND ADDRESS (3890)                  MDC023 20540001
 IOBSTBYT DS    0BL2 -    STATUS BITS 32-47 (3890)                MDC024 20550001
-IOBUSTAT DS    B -       CSW UNIT STATUS FLAGS (3800) (MDC311) ıZ40MP9A 20560001
-IOBUSB0  EQU   X'80' -   ATTENTION  (MDC312)                   ıZ40MP9A 20570001
-IOBUSB1  EQU   X'40' -   STATUS MODIFIER  (MDC313)             ıZ40MP9A 20580001
-IOBUSB2  EQU   X'20' -   CONTROL UNIT END  (MDC314)            ıZ40MP9A 20590001
-IOBUSB3  EQU   X'10' -   BUSY  (MDC315)                        ıZ40MP9A 20600001
-IOBUSB4  EQU   X'08' -   CHANNEL END  (MDC316)                 ıZ40MP9A 20610001
-IOBUSB5  EQU   X'04' -   DEVICE END  (MDC317)                  ıZ40MP9A 20620001
-IOBUSB6  EQU   X'02' -   UNIT CHECK  (MDC318)                  ıZ40MP9A 20630001
-IOBUSB7  EQU   X'01' -   UNIT EXCEPTION  (MDC319)              ıZ40MP9A 20640001
+IOBUSTAT DS    B -       CSW UNIT STATUS FLAGS (3800) (MDC311) √µZ40MP9A 20560001
+IOBUSB0  EQU   X'80' -   ATTENTION  (MDC312)                   √µZ40MP9A 20570001
+IOBUSB1  EQU   X'40' -   STATUS MODIFIER  (MDC313)             √µZ40MP9A 20580001
+IOBUSB2  EQU   X'20' -   CONTROL UNIT END  (MDC314)            √µZ40MP9A 20590001
+IOBUSB3  EQU   X'10' -   BUSY  (MDC315)                        √µZ40MP9A 20600001
+IOBUSB4  EQU   X'08' -   CHANNEL END  (MDC316)                 √µZ40MP9A 20610001
+IOBUSB5  EQU   X'04' -   DEVICE END  (MDC317)                  √µZ40MP9A 20620001
+IOBUSB6  EQU   X'02' -   UNIT CHECK  (MDC318)                  √µZ40MP9A 20630001
+IOBUSB7  EQU   X'01' -   UNIT EXCEPTION  (MDC319)              √µZ40MP9A 20640001
 IOBCSTAT DS    B -       CSW CHANNEL STATUS FLAGS (3800)                20650001
-*                        (MDC320)                              ıZ40MP9A 20660001
-IOBCSB0  EQU   X'80' -   PROGRAM CONTROL INTERRUPT  (MDC321)   ıZ40MP9A 20670001
-IOBCSB1  EQU   X'40' -   INCORRECT LENGTH  (MDC322)            ıZ40MP9A 20680001
-IOBCSB2  EQU   X'20' -   PROGRAM CHECK  (MDC323)               ıZ40MP9A 20690001
-IOBCSB3  EQU   X'10' -   PROTECTION CHECK  (MDC324)            ıZ40MP9A 20700001
-IOBCSB4  EQU   X'08' -   CHANNEL DATA CHECK  (MDC325)          ıZ40MP9A 20710001
-IOBCSB5  EQU   X'04' -   CHANNEL CONTROL CHECK  (MDC326)       ıZ40MP9A 20720001
-IOBCSB6  EQU   X'02' -   INTERFACE CONTROL CHECK  (MDC327)     ıZ40MP9A 20730001
-IOBCSB7  EQU   X'01' -   CHAINING CHECK  (MDC328)              ıZ40MP9A 20740001
+*                        (MDC320)                              √µZ40MP9A 20660001
+IOBCSB0  EQU   X'80' -   PROGRAM CONTROL INTERRUPT  (MDC321)   √µZ40MP9A 20670001
+IOBCSB1  EQU   X'40' -   INCORRECT LENGTH  (MDC322)            √µZ40MP9A 20680001
+IOBCSB2  EQU   X'20' -   PROGRAM CHECK  (MDC323)               √µZ40MP9A 20690001
+IOBCSB3  EQU   X'10' -   PROTECTION CHECK  (MDC324)            √µZ40MP9A 20700001
+IOBCSB4  EQU   X'08' -   CHANNEL DATA CHECK  (MDC325)          √µZ40MP9A 20710001
+IOBCSB5  EQU   X'04' -   CHANNEL CONTROL CHECK  (MDC326)       √µZ40MP9A 20720001
+IOBCSB6  EQU   X'02' -   INTERFACE CONTROL CHECK  (MDC327)     √µZ40MP9A 20730001
+IOBCSB7  EQU   X'01' -   CHAINING CHECK  (MDC328)              √µZ40MP9A 20740001
          DS    XL2 -     LAST TWO BYTES OF IOBCSW                       20750001
 IOBSTART DS    0A -      ADDRESS OF CHANNEL PROGRAM TO BE EXECUTED      20760001
 IOBSIOCC DS    B -       SIO CODE.  BITS 2 AND 3 CONTAIN CONDITION CODE 20770001
@@ -2171,18 +2171,18 @@ IOBGDPOL EQU   X'80' -   RE-ENTER SIO APPENDAGE FOR OLTEP GUARANTEED    20830001
 *                        DEVICE PATH                             MDC012 20840001
 IOBCC3WE EQU   X'40' -   USER REQUESTS THAT IOS POST A X'6D' FOR A      20850001
 *                        CONDITION CODE 3 ON ATTEMPTED I/O OPERATIONS   20860001
-*                        (OS/VS2)  (MDC310)                    ıZ309P9A 20870001
+*                        (OS/VS2)  (MDC310)                    √µZ309P9A 20870001
 IOBPMERR EQU   X'20' -   VTAM SETS THIS BIT ON TO INDICATE TO IOS THAT  20880001
 *                        VTAM SHOULD BE POSTED WITH A PERMANENT I/O     20890001
 *                        ERROR BECAUSE ALL ALTERNATE PATHS TO THE 3705  20900001
-*                        HAVE BEEN TRIED (OS/VS1)  (MDC329)    ıX04BH9A 20910001
-IOBCEF   EQU   X'10' -   IOB COMMON EXTENSION IS AVAILABLE         ı02C 20920001
+*                        HAVE BEEN TRIED (OS/VS1)  (MDC329)    √µX04BH9A 20910001
+IOBCEF   EQU   X'10' -   IOB COMMON EXTENSION IS AVAILABLE         √µ02C 20920001
 IOBRSV41 EQU   X'08',,C'X' - RESERVED                                   20930001
 IOBRSV42 EQU   X'04',,C'X' - RESERVED                                   20940001
 IOBJES3I EQU   X'02' -   JES3 INTERVENTION REQUIRED NOTIFICATION.       20950001
 *                        SETTING THIS BIT WILL RESULT IN TURNING ON BIT 20960001
 *                        IOSPGDPX IN THE IOSB.  (OS/VS2)                20970001
-*                        (MDC305)                              ıY02BP9A 20980001
+*                        (MDC305)                              √µY02BP9A 20980001
 IOBRSV44 EQU   X'01',,C'X' - RESERVED                                   20990001
 IOBDCBPB DC    AL3(TAPE) ADDRESS OF DCB ASSOCIATED WITH THIS IOB        21000001
 IOBRESTR DS    0A -      AFTER SVC 16 (PURGE) - QUIESCE - ADDRESS OF    21010001
@@ -2687,14 +2687,14 @@ CAPS     CSECT                                                          25940000
          DC    C'                '     X'30'                            25990000
          DC    C'           .<(+!'     X'40'                            26000000
          DC    C'&&          $*);^'    X'50'                            26010000
-         DC    C'-/        ô,%_>?'     X'60'                            26020000
-         DC    C'          :#ı ="'     X'70'                            26030000
+         DC    C'-/        ¬ô,%_>?'     X'60'                            26020000
+         DC    C'          :#√µ ="'     X'70'                            26030000
          DC    C' ABCDEFGHI      '     X'80'                            26040000
          DC    C' JKLMNOPQR      '     X'90'                            26050000
-         DC    C'·.STUVWXYZ      '     X'A0'                            26060000
+         DC    C'√°.STUVWXYZ      '     X'A0'                            26060000
          DC    C'                '     X'B0'                            26070000
-         DC    C'éABCDEFGHI      '     X'C0'                            26080000
-         DC    C'öJKLMNOPQR      '     X'D0'                            26090000
+         DC    C'¬éABCDEFGHI      '     X'C0'                            26080000
+         DC    C'¬öJKLMNOPQR      '     X'D0'                            26090000
          DC    C'  STUVWXYZ      '     X'E0'                            26100000
          DC    C'0123456789      '     X'F0'                            26110000
 *                                                                       26120000
@@ -2703,17 +2703,17 @@ NONDISPL CSECT                                                          26130000
          DC    C'................'     X'10'                            26150000
          DC    C'................'     X'20'                            26160000
          DC    C'................'     X'30'                            26170000
-         DC    C' .........é.<(+!'     X'40'                            26180000
+         DC    C' .........¬é.<(+!'     X'40'                            26180000
          DC    C'&&..........$*);^'    X'50'                            26190000
-         DC    C'-/........î,%_>?'     X'60'                            26200000
-         DC    C'..........:#ı''="'    X'70'                            26210000
+         DC    C'-/........¬î,%_>?'     X'60'                            26200000
+         DC    C'..........:#√µ''="'    X'70'                            26210000
          DC    C'.abcdefghi......'     X'80'                            26220000
          DC    C'.jklmnopqr......'     X'90'                            26230000
-         DC    C'·.stuvwxyz......'     X'A0'                            26240000
+         DC    C'√°.stuvwxyz......'     X'A0'                            26240000
          DC    C'................'     X'B0'                            26250000
-         DC    C'ÑABCDEFGHI......'     X'C0'                            26260000
-         DC    C'ÅJKLMNOPQR......'     X'D0'                            26270000
-         DC    C'ô.STUVWXYZ......'     X'E0'                            26280000
+         DC    C'¬ÑABCDEFGHI......'     X'C0'                            26260000
+         DC    C'¬ÅJKLMNOPQR......'     X'D0'                            26270000
+         DC    C'¬ô.STUVWXYZ......'     X'E0'                            26280000
          DC    C'0123456789......'     X'F0'                            26290000
 *                                                                       26300000
 HEX      CSECT                                                          26310000
