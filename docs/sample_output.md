@@ -132,5 +132,22 @@ EOF1   Data Set Identifier: SYS1.PARMLIB.BACKUP
        EOF1: 2       EOF2: 2       UTLx: 0      
        EOV1: 0       EOV2: 0      
 --------------------------- Bottom of data ---------------------------
+
+
+
+
+F DTL,ANALYSE
+DTL  Display Tape Labels           
+DTL, by Christian Kulovits 1994     Version 2.1    22/12/2026  20:12:30
+ANA   File  Block Id  Blocks   Max   Min    12 Bytes of 1st Block
+         1  01000000       3     80    80   E5D6D3F1 C3D4C4C1 D6C64040
+         2  01000004      48   3120  1600   6161C9C5 C6C2D9F1 F440C5E7
+         3  01000035       2     80    80   C5D6C6F1 E2E8E2F1 4BD7D9D6
+         4  01000038       2     80    80   C8C4D9F1 E2E8E2F1 4BD7C1D9
+         5  0100003B      19   6160  2400   6161E2E8 E2E4E3F1 40C4C440
+         6  0100004F       2     80    80   C5D6C6F1 E2E8E2F1 4BD7C1D9
+            01000052  Logical end of volume reached
+--------------------------- Bottom of data ---------------------------
 ```
+
 
